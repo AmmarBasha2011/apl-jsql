@@ -3,7 +3,7 @@
  "package": "jsql",
  "version": "1.0.0",
  "title": "مكتبة jsql للغة APL",
- "description": "مكتبة jsql للغة APL. كلمات عربية للغة APL تلف حزمة jsql.",
+ "description": "تصفية استعلامات JSON بأمان بأسماء عربية: التحقق من الفلاتر وتدفّقها.",
  "entry": "jsql_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
