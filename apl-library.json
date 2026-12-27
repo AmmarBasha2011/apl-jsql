@@ -9,7 +9,8 @@
   "python": ">=3.9",
   "requires": [
     "jsql",
-    "jinja2"
+    "jinja2",
+    "sqlalchemy"
   ],
   "libraries": [],
   "keywords": [
