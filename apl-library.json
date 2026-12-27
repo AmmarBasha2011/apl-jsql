@@ -1,20 +1,21 @@
 {
- "name": "jsql",
- "package": "jsql",
- "version": "1.0.0",
- "title": "مكتبة jsql للغة APL",
- "description": "تصفية استعلامات JSON بأمان بأسماء عربية: التحقق من الفلاتر وتدفّقها.",
- "entry": "jsql_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "jsql"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "jsql"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-jsql"
+  "name": "jsql",
+  "package": "jsql",
+  "version": "1.0.0",
+  "title": "مكتبة jsql للغة APL",
+  "description": "تصفية استعلامات JSON بأمان بأسماء عربية: التحقق من الفلاتر وتدفّقها.",
+  "entry": "jsql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsql",
+    "jinja2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsql"
 }
